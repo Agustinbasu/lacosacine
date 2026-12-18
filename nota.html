@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lacosacine</title>
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+
+<!-- Modal Crear Cuenta -->
+
+
+<body class="grillasnota">
+
+<div id="modalCrearCuenta" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal('modalCrearCuenta')">&times;</span>
+
+    <!-- FORMULARIO -->
+    <div id="formularioCrearCuenta">
+      <h2 class="titulomodal">La Cosa Cine</h2>
+      <p class="subtitulomodal">Crea tu Cuenta</p>
+      <form class="interior">
+        <input type="text" name="nombre" id="nombre" placeholder="Nombre de usuario"><br><br>
+        <input type="email" name="mail" id="mail" placeholder="Mail"><br><br>
+        <input type="password" name="invitado" id="invitado" placeholder="Contraseña"><br><br>
+        <input class="boton" type="submit" id="submit" value="Crear cuenta">
+      </form>
+    </div>
+
+    <!-- MENSAJE DE ÉXITO -->
+    <div id="mensajeExito" style="display: none; text-align: center;">
+      <img src="data/imagenes/check.png" alt="check" style="width: 80px; margin: 20px 0;">
+      <h1 class="checktit">¡Tu cuenta se creó con éxito!</h1>
+      <button class="boton margenbot" onclick="cerrarModal('modalCrearCuenta')">Confirmar</button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Modal Iniciar Sesión -->
+<div id="modalIniciarSesion" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal('modalIniciarSesion')">&times;</span>
+   <h2 class="titulomodal">La Cosa Cine</h2>
+      <p class="subtitulomodal">Inicia sesion</p>
+    <form class="interior">
+        <input type="text" name="nombre" id="nombre-login" placeholder="Mail o Nombre de usuario">
+<input type="password" name="invitado" id="invitado-login" placeholder="Contraseña">
+<input class="boton submitin" type="submit" id="submit-login" value="Iniciar sesión">
+        <input type="submit" id="submitol" value="¿Olvidaste tu contraseña?">
+      </form>
+    
+  </div>
+</div>
+
+   <header>
+             <div class="bci margenes" >
+       <button class="buscador"><img src="/data/imagenes/buscador.png" alt="buscador"></button>
+       <div>
+        <button class="crearcuenta">Crear cuenta</button>
+    <button class="iniciosesion">Iniciar sesion</button> 
+    <img id="imagen-crear" src="data/imagenes/crearcuenta.png" alt="perfil crear" style="width: 40px; height: 40px; border-radius: 50%; display: none;">
+<img id="imagen-login" src="data/imagenes/fotoperfil.png" alt="perfil login" style="width: 40px; height: 40px; border-radius: 50%; display: none;">
+       </div> 
+    </div>
+        <img class="marca" src="data/imagenes/lacosamarca.png" alt="marca">
+   </header>
+
+   <section class="secciones margenes"> 
+    
+    <a href="index.html"><button  class="botsel">Home</button></a>
+    <button class="botsec">Comunidad</button>
+    <button class="botsec">Cine</button>
+    <button class="botsec">Series</button>
+    <button class="botsec">Cultura Pop</button>
+   
+   </section>
+
+
+<section class="bienvenido" id="bienvenida" style="display: none;">
+  <div class="contenedor-bienvenido">
+    <img src="data/imagenes/bienvenido.png" alt="bienvenido">
+    <h1>¡Bienvenido/a <span id="nombre-placeholder">NOMBRE</span>!</h1>
+    <h2>Disfruta la funcion</h2>
+  </div>
+</section>
+
+<section class="titulo">
+       <h1  class="margenes tituloseccion margencard2 titulonota">The Sandman revela el trailer de su 2da temporada</h1>
+       <img src="data/imagenes/lineastitulonota.png" alt="linea" width="1135">
+       <img class="imagennota margenes" src="data/imagenes/portadanota.png" alt="thesanndman">
+       <p class=" margenes fecha">Junio 17, 2025</p>
+
+   </section>
+
+    <section class="cuerponota">
+      <div class="fondonota margenes">
+        <p><strong>Netflix</strong> anuncia el esperado regreso de <strong>The Sandman</strong>con el primer adelanto de su segunda y última entrega, que se estrena en julio.</p>
+      <p>Como ya se ha vuelto costumbre con sus producciones más exitosas, así como hizo con <strong>Stranger Things</strong>y <strong>Cobra Kai</strong>, la plataforma de streaming de la N roja ha decidido presentar el desenlace de la adaptación de la obra de <strong>Neil Gaiman</strong>en dos partes.</p>
+      <p>Luego de las terribles acusaciones en contra del popular autor, los fans podrán disfrutar del final de esta historia que comenzó en 2022 a partir del 1 de julio, <strong>con la segunda parte estrenándose el 24 de ese mismo mes</strong>. Así que la espera, al menos esta vez, no será tan larga.</p>
+      <p>The Sandman es una historia fantástica se centra en Sueño, un ser poderoso que, como su propio nombre indica, es la encarnación de las imágenes oníricas. Un día, es capturado por Roderick Burgess, un humano en busca de Muerte para poder revivir a su hijo. Sin embargo, consigue encerrar al Rey de los Sueños antes de hacerse con sus tres preciados bártulos: la arena, el rubí y el yelmo.</p>
+      <p>Varios años después, éste es liberado y emprende un viaje por varios mundos para conseguir sus bártulos de poder. Entre ellos el Infierno, donde tendrá que enfrentarse al poderoso Lucifer en una encarnizada lucha mental o también la Tierra donde se encuentra el preciado rubí que está siendo usado para fines horribles.</p>
+      <p>En la segunda temporada, tras un fatídico reencuentro con su familia, Sueño debe afrontar una decisión imposible tras otra mientras intenta salvarse a sí mismo, a su reino y al mundo de las épicas consecuencias de sus fechorías pasadas.</p>
+      <p>Para enmendar sus errores, deberá enfrentarse a viejos amigos y enemigos, dioses, monstruos y mortales. Pero el camino hacia el perdón está lleno de giros inesperados, y la verdadera absolución puede costarle todo.</p>
+      </div>
+      
+   </section>
+
+   <section class="trailer">
+  <p class="margenes marginnota">Aquí te dejamos el tráiler!</p>
+  <a href="https://www.youtube.com/watch?v=ylT1cG9gmHw"><img src="data/imagenes/trailernota.png" alt="trailer"></a>
+   </section>
+
+   <section class="autora">
+    <div class=" margenes cardautora marginnota">
+      <div>
+<img src="data/imagenes/fotoautora.png" alt="autora">
+    </div>
+    <div class="margenesautora">
+<p class="nombreautora"><strong>Macarena Diaz</strong></p>
+<p class="textoautora">Escritora, community manager y entrevistadora. Fan de Superman, team DC, puede hablar a base de frases de Friends o Los Simpson.</p>
+    </div>
+    </div>
+    
+  </section>
+
+  <section class="comentarios">
+  <h1 class="margenes tituloseccion margencard2 titulonos marginnota">6 Comentarios</h1>
+  <div class="espaciado" id="lista-comentarios">
+<div class="margenes cardcomnota marginnota">
+  <div>
+<img class="fotoperfilnota" src="data/imagenes/fotoperfilnota2.png" alt="foto de perfil">
+  </div>
+  <div>
+<p class="nombrecom"><strong>Marissabon</strong></p>
+<img class="linearoja" src="data/imagenes/lineacomentario.png" alt="linea roja" width="800" height="5">
+<p>¡Por fin! La estaba esperando desde que terminó la primera temporada. Qué ganas de ver más de Morfeo.</p>
+<div class="footcoment">
+  <img src="data/imagenes/like.png" alt="like" width="30" height="30">
+<img src="data/imagenes/dislike.png" alt="diislike" width="30" height="30">
+<p><strong>Responder</strong></p>
+</div>
+  </div>
+ </div>
+
+<div class="margenes cardcomnota marginnota">
+  <div>
+<img class="fotoperfilnota" src="data/imagenes/fotoperfilnota1.png" alt="foto de perfil">
+  </div>
+  <div>
+<p class="nombrecom"><strong>Alicequeen02</strong></p>
+<img class="linearoja" src="data/imagenes/lineacomentario.png" alt="linea roja" width="800" height="5">
+<p>Espero que adapten bien Season of Mists, es uno de mis arcos favoritos del cómic.</p>
+<div class="footcoment">
+  <img src="data/imagenes/like.png" alt="like" width="30" height="30">
+<img src="data/imagenes/dislike.png" alt="diislike" width="30" height="30">
+<p><strong>Responder</strong></p>
+</div>
+  </div>
+ </div>
+
+ <div class="margenes cardcomnota marginnota">
+  <div>
+<img class="fotoperfilnota" src="data/imagenes/fotoperfilnota3.png" alt="foto de perfil">
+  </div>
+  <div>
+<p class="nombrecom"><strong>PedroParker2034</strong></p>
+<img class="linearoja" src="data/imagenes/lineacomentario.png" alt="linea roja" width="800" height="5">
+<p>Ojalá le den más protagonismo a Muerte esta temporada. Fue lo mejor de la primera.</p>
+<div class="footcoment">
+  <img src="data/imagenes/like.png" alt="like" width="30" height="30">
+<img src="data/imagenes/dislike.png" alt="diislike" width="30" height="30">
+<p><strong>Responder</strong></p>
+</div>
+  </div>
+ </div>
+
+ <div class="margenes cardcomnota marginnota">
+  <div>
+<img class="fotoperfilnota" src="data/imagenes/fotoperfilnota4.png" alt="foto de perfil">
+  </div>
+  <div>
+<p class="nombrecom"><strong>LizzyLu</strong></p>
+<img class="linearoja" src="data/imagenes/lineacomentario.png" alt="linea roja" width="800" height="5">
+<p>La estética del tráiler es impresionante. Netflix parece haber subido la apuesta esta vez.</p>
+<div class="footcoment">
+  <img src="data/imagenes/like.png" alt="like" width="30" height="30">
+<img src="data/imagenes/dislike.png" alt="diislike" width="30" height="30">
+<p><strong>Responder</strong></p>
+</div>
+  </div>
+ </div>
+
+ <div class="margenes cardcomnota marginnota">
+  <div>
+<img class="fotoperfilnota" src="data/imagenes/fotoperfilnota5.png" alt="foto de perfil">
+  </div>
+  <div>
+<p class="nombrecom"><strong>PrinceofCrime01</strong></p>
+<img class="linearoja" src="data/imagenes/lineacomentario.png" alt="linea roja" width="800" height="5">
+<p>Me encanta que mantengan el mismo elenco. Tom Sturridge nació para este papel.</p>
+<div class="footcoment">
+  <img src="data/imagenes/like.png" alt="like" width="30" height="30">
+<img src="data/imagenes/dislike.png" alt="diislike" width="30" height="30">
+<p><strong>Responder</strong></p>
+</div>
+  </div>
+ </div>
+
+ <div class="margenes cardcomnota marginnota">
+  <div>
+<img class="fotoperfilnota" src="data/imagenes/fotoperfilnota6.png" alt="foto de perfil">
+  </div>
+  <div>
+<p class="nombrecom"><strong>MATTEOLI2.0</strong></p>
+<img class="linearoja" src="data/imagenes/lineacomentario.png" alt="linea roja" width="800" height="5">
+<p>No entendí mucho del tráiler, pero igual me atrapó. ¿Alguien sabe qué parte del cómic están adaptando?</p>
+<div class="footcoment">
+  <img src="data/imagenes/like.png" alt="like" width="30" height="30">
+<img src="data/imagenes/dislike.png" alt="diislike" width="30" height="30">
+<p><strong>Responder</strong></p>
+</div>
+  </div>
+ </div>
+
+ <section class="formulario-comentario margenes">
+  <img src="data/imagenes/fotoperfil.png" alt="avatar" class="avatar-comentario">
+  <div class="input-contenedor">
+    <input type="text" id="input-comentario" placeholder="Deja un comentario...">
+    <button id="btn-enviar-comentario">
+      <img src="data/imagenes/enviar.png" alt="Enviar">
+    </button>
+  </div>
+</section>
+
+</div>
+  </section>
+ 
+  
+
+
+
+   
+   <footer class="foot">
+    <img  class="margenesfoot" src="data/imagenes/redessociales.png" alt="redes">
+    <p class="tamanofoot margenesfoot">Politica de privacidad    |    Accesibilidad    |    Ayuda y soporte    |    Opciones de cookies</p>
+    <p class="tamanofoot margenesfoot">© 2025 La Cosa Cine - web@lacosacine.com</p>
+   </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
+  
+</body>
+</html>
+
+

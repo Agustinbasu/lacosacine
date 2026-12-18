@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lacosacine</title>
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+    <link rel="stylesheet" href="./estilos.css">
+</head>
+
+<!-- Modal Crear Cuenta -->
+
+
+<body class="grillas">
+
+<div id="modalCrearCuenta" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal('modalCrearCuenta')">&times;</span>
+
+    <!-- FORMULARIO -->
+    <div id="formularioCrearCuenta">
+      <h2 class="titulomodal">La Cosa Cine</h2>
+      <p class="subtitulomodal">Crea tu Cuenta</p>
+      <form class="interior">
+        <input type="text" name="nombre" id="nombre" placeholder="Nombre de usuario"><br><br>
+        <input type="email" name="mail" id="mail" placeholder="Mail"><br><br>
+        <input type="password" name="invitado" id="invitado" placeholder="Contraseña"><br><br>
+        <input class="boton" type="submit" id="submit" value="Crear cuenta">
+      </form>
+    </div>
+
+    <!-- MENSAJE DE ÉXITO -->
+    <div id="mensajeExito" style="display: none; text-align: center;">
+      <img src="data/imagenes/check.png" alt="check" style="width: 80px; margin: 20px 0;">
+      <h1 class="checktit">¡Tu cuenta se creó con éxito!</h1>
+      <button class="boton margenbot" onclick="cerrarModal('modalCrearCuenta')">Confirmar</button>
+    </div>
+
+  </div>
+</div>
+
+
+<!-- Modal Iniciar Sesión -->
+<div id="modalIniciarSesion" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar" onclick="cerrarModal('modalIniciarSesion')">&times;</span>
+   <h2 class="titulomodal">La Cosa Cine</h2>
+      <p class="subtitulomodal">Inicia sesion</p>
+    <form class="interior">
+        <input type="text" name="nombre" id="nombre-login" placeholder="Mail o Nombre de usuario">
+<input type="password" name="invitado" id="invitado-login" placeholder="Contraseña">
+<input class="boton submitin" type="submit" id="submit-login" value="Iniciar sesión">
+        <input type="submit" id="submitol" value="¿Olvidaste tu contraseña?">
+      </form>
+    
+  </div>
+</div>
+
+   <header>
+             <div class="bci margenes" >
+       <button class="buscador"><img src="/data/imagenes/buscador.png" alt="buscador"></button>
+       <div>
+        <button class="crearcuenta">Crear cuenta</button>
+    <button class="iniciosesion">Iniciar sesion</button> 
+    <img id="imagen-crear" src="data/imagenes/crearcuenta.png" alt="perfil crear" style="width: 40px; height: 40px; border-radius: 50%; display: none;">
+<img id="imagen-login" src="data/imagenes/fotoperfil.png" alt="perfil login" style="width: 40px; height: 40px; border-radius: 50%; display: none;">
+       </div> 
+    </div>
+        <img class="marca" src="data/imagenes/lacosamarca.png" alt="marca">
+   </header>
+
+   <section class="secciones margenes"> 
+    
+    <button  class="botsel">Home</button>
+    <button class="botsec">Comunidad</button>
+    <button class="botsec">Cine</button>
+    <button class="botsec">Series</button>
+    <button class="botsec">Cultura Pop</button>
+   
+   </section>
+
+
+<section class="bienvenido" id="bienvenida" style="display: none;">
+  <div class="contenedor-bienvenido">
+    <img src="data/imagenes/bienvenido.png" alt="bienvenido">
+    <h1>¡Bienvenido/a <span id="nombre-placeholder">NOMBRE</span>!</h1>
+    <h2>Disfruta la funcion</h2>
+  </div>
+</section>
+
+   <section class="ultimasnoticias">
+    <h1 class="margenes tituloseccion">Ultimas noticias</h1>
+    <div class="carrusel">
+<div class="splide" id="carousel-ultimas-noticias" aria-label="Últimas noticias">
+  <div class="splide__track">
+    <ul class="splide__list">
+      <li class="splide__slide">
+        <div class="card2 margenes">
+      <div>
+      <img class="imagennoticia2" src="data/imagenes/noticia1.png" alt="midhunter">
+      </div>
+      <div class="margenescard">
+      <div class="fecha">
+        <div>
+                   <button class="secc">Series</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 18, 2025</p>
+              </div>
+                
+            </div>
+      <div class="titulonoticia">
+        <p class="tit titulocard2">¿Mindhunter podría volver con una película?</p>
+      </div>
+      </div>
+    </div>
+        
+      </li>
+      <li class="splide__slide">
+        <div class="card2 margenes">
+      <div>
+      <img class="imagennoticia2" src="data/imagenes/noticia2.png" alt="marvel">
+      </div>
+      <div class="margenescard">
+      <div class="fecha">
+        <div>
+                   <button class="secc">Cultura Pop</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 17, 2025</p>
+              </div>
+                
+            </div>
+      <div class="titulonoticia">
+        <p class="tit titulocard2">James Gunn sobre los problemas de Marvel Studios</p>
+      </div>
+      </div>
+    </div>
+      </li>
+      <li class="splide__slide">
+        <div class="card2 margenes">
+      <div>
+      <img class="imagennoticia2" src="data/imagenes/noticia3.png" alt="sandman">
+      </div>
+      <div class="margenescard">
+      <div class="fecha">
+        <div>
+                   <button class="secc">Cultura Pop</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 17, 2025</p>
+              </div>
+                
+            </div>
+      <div class="titulonoticia">
+        <p class="tit titulocard2">Disney y Universal contra la IA</p>
+      </div>
+      </div>
+    </div>
+      </li>
+      <li class="splide__slide">
+        <div class="card2 margenes">
+      <div>
+      <img class="imagennoticia2" src="data/imagenes/noticia4.png" alt="taquilla">
+      </div>
+      <div class="margenescard">
+      <div class="fecha">
+        <div>
+                   <button class="secc">Cine</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 16, 2025</p>
+              </div>
+                
+            </div>
+      <div class="titulonoticia">
+        <p class="tit titulocard2">La batalla por la taquilla de Julio</p>
+      </div>
+      </div>
+    </div>
+      </li>
+    </ul>
+  </div>
+</div>
+    </div>
+   </section> 
+   
+   <section class="notasparavos">
+
+    <h1 class="margenes tituloseccion margencard2">Notas para vos</h1>
+
+    <a href="nota.html">
+      <div class="notasparavoscolumnas">
+      <div class="notasparavosfilas"> 
+        <div class="card-carrusel">
+          <img class="imagennoticia" src="./data/imagenes/the sandman.png" alt="Noticia 1">
+          <div class="contenido-card">
+            <div class="fecha"> 
+              <div>
+                   <button class="secc">Series</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 17, 2025</p>
+              </div>
+               
+            </div>
+            <div class="titulonoticia">
+            <p class="tit">The Sandman revela el trailer de su 2da temporada</p>
+            </div>
+          </div>
+        </div>
+    </a>
+
+        <div class="card-carrusel">
+          <img class="imagennoticia" src="./data/imagenes/baldoni lively.png" alt="Noticia 1">
+          <div class="contenido-card">
+            <div class="fecha">
+              <div>
+                   <button class="secc">Cultura Pop</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 10, 2025</p>
+              </div>
+                
+            </div>
+            <div class="titulonoticia">
+            <p class="tit">Justin Baldoni pierde causa contra Blake Lively</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-carrusel">
+          <img class="imagennoticia" src="./data/imagenes/28yl 1.png" alt="Noticia 1">
+          <div class="contenido-card">
+            <div class="fecha">
+              <div>
+                   <button class="secc">Cine</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 13, 2025</p>
+              </div>
+                
+            </div>
+            <div class="titulonoticia">
+            <p class="tit">28 Years Later enfrenta primeras reacciones</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notasparavosfilas">
+        <div class="card-carrusel">
+          <img class="imagennoticia" src="./data/imagenes/elio.png" alt="Noticia 1">
+          <div class="contenido-card">
+            <div class="fecha">
+              <div>
+                   <button class="secc">Cine</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 12, 2025</p>
+              </div>
+                
+            </div>
+            <div class="titulonoticia">
+            <p class="tit">Elio enfrenta sus primeras reacciones</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-carrusel">
+          <img class="imagennoticia" src="./data/imagenes/freaky friday.png" alt="Noticia 1">
+          <div class="contenido-card">
+            <div class="fecha">
+              <div>
+                   <button class="secc">Cine</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 6, 2025</p>
+              </div>
+                
+            </div>
+            <div class="titulonoticia">
+            <p class="tit">Freaky Friday 2: revela nuevo adelanto</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-carrusel">
+          <img class="imagennoticia" src="./data/imagenes/carrie 1.png" alt="Noticia 1">
+          <div class="contenido-card">
+            <div class="fecha">
+              <div>
+                   <button class="secc">Cine</button>
+                </div>
+              <div class="fechaf">
+                <img class="calendario" src="data/imagenes/calendario.png" alt="calendario">
+                <p class="textfecha">Junio 2, 2025</p>
+              </div>
+                
+            </div>
+            <div class="titulonoticia">
+            <p class="tit">Carrie de Mike Flanagan confirma su elenco</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   </section>
+   
+
+   <section class="comentarios">
+    <h1 class="margenes tituloseccion margencard2">Comentarios destacados</h1>
+
+    <div class="comentarios-grid margenes">
+
+      <div class="cardcomentarios">
+        <div class="titulocomentario">
+          <p class="margenescomentarios">¿Mindhunter podría volver como una película?</p>
+        </div>
+        <div class="cuerpocomentario">
+          <p class="margenescomentarios texto-comentario-corto">Ojalá aclaren si sigue Jonathan Groff y Holt McCallany. Me importa más el casting que el formato</p>
+          <img src="data/imagenes/lineacomentario.png" alt="linea">
+          <div class="comentario-footer-content margenescomentarios">
+            <div class="comentario-autor">
+              <img src="data/imagenes/fotoperfil5.png" alt="fotodeperfil" width="45" height="45">
+              <p class="alineado">emillyy01</p>
+            </div>
+            <div class="comentario-acciones">
+              <img class="alineado" src="data/imagenes/like.png" alt="like" width="25" height="25">
+              <img class="alineado" src="data/imagenes/dislike.png" alt="dislike" width="25" height="25">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardcomentarios">
+        <div class="titulocomentario">
+          <p class="margenescomentarios">¿Mindhunter podría volver como una película?</p>
+        </div>
+        <div class="cuerpocomentario">
+          <p class="margenescomentarios texto-comentario-normal">Me vuela la cabeza pensar que Mindhunter vuelva en formato película. La serie tenía un ritmo pausado y de tensión, ¿lo podrán trasladar bien al cine?</p>
+          <img src="data/imagenes/lineacomentario.png" alt="linea">
+          <div class="comentario-footer-content margenescomentarios">
+            <div class="comentario-autor">
+              <img src="data/imagenes/fotoperfil1.png" alt="fotodeperfil" width="45" height="45">
+              <p class="alineado">Jacobb08</p>
+            </div>
+            <div class="comentario-acciones">
+              <img class="alineado" src="data/imagenes/like.png" alt="like" width="25" height="25">
+              <img class="alineado" src="data/imagenes/dislike.png" alt="dislike" width="25" height="25">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardcomentarios">
+        <div class="titulocomentario">
+          <p class="margenescomentarios">Netflix prepara otro reboot de un clásico</p>
+        </div>
+        <div class="cuerpocomentario">
+          <p class="margenescomentarios texto-comentario-medio">Basta de remakes ¿en serio necesitamos otra versión de todo?</p>
+          <img src="data/imagenes/lineacomentario.png" alt="linea">
+          <div class="comentario-footer-content margenescomentarios">
+            <div class="comentario-autor">
+              <img src="data/imagenes/fotoperfil3.png" alt="fotodeperfil" width="45" height="45">
+              <p class="alineado">miaa93</p>
+            </div>
+            <div class="comentario-acciones">
+              <img class="alineado" src="data/imagenes/like.png" alt="like" width="25" height="25">
+              <img class="alineado" src="data/imagenes/dislike.png" alt="dislike" width="25" height="25">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardcomentarios">
+        <div class="titulocomentario">
+          <p class="margenescomentarios">Jeremy Allen White se convierte en Bruce Springsteen</p>
+        </div>
+        <div class="cuerpocomentario">
+          <p class="margenescomentarios texto-comentario-medio">¡Qué actorazo es Jeremy Allen White! Lo banco como Bruce</p>
+          <img src="data/imagenes/lineacomentario.png" alt="linea">
+          <div class="comentario-footer-content margenescomentarios">
+            <div class="comentario-autor">
+              <img src="data/imagenes/fotoperfil4.png" alt="fotodeperfil" width="45" height="45">
+              <p class="alineado">Max95</p>
+            </div>
+            <div class="comentario-acciones">
+              <img class="alineado" src="data/imagenes/like.png" alt="like" width="25" height="25">
+              <img class="alineado" src="data/imagenes/dislike.png" alt="dislike" width="25" height="25">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardcomentarios">
+        <div class="titulocomentario">
+          <p class="margenescomentarios">¿Mindhunter podría volver como una película?</p>
+        </div>
+        <div class="cuerpocomentario">
+          <p class="margenescomentarios texto-comentario-corto">Si David Fincher está detrás, me anoto de cabeza. Pero sin él, paso. Ese tono es insustituible</p>
+          <img src="data/imagenes/lineacomentario.png" alt="linea">
+          <div class="comentario-footer-content margenescomentarios">
+            <div class="comentario-autor">
+              <img src="data/imagenes/fotoperfil7.png" alt="fotodeperfil" width="45" height="45">
+              <p class="alineado">cori05</p>
+            </div>
+            <div class="comentario-acciones">
+              <img class="alineado" src="data/imagenes/like.png" alt="like" width="25" height="25">
+              <img class="alineado" src="data/imagenes/dislike.png" alt="dislike" width="25" height="25">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardcomentarios">
+        <div class="titulocomentario">
+          <p class="margenescomentarios">Netflix prepara otro reboot de un clásico</p>
+        </div>
+        <div class="cuerpocomentario">
+          <p class="margenescomentarios texto-comentario-medio">Reboot de los 90s con estilo moderno. Me encanta la vibra que le están dando</p>
+          <img src="data/imagenes/lineacomentario.png" alt="linea">
+          <div class="comentario-footer-content margenescomentarios">
+            <div class="comentario-autor">
+              <img src="data/imagenes/fotoperfil2.png" alt="fotodeperfil" width="45" height="45">
+              <p class="alineado">lipa95</p>
+            </div>
+            <div class="comentario-acciones">
+              <img class="alineado" src="data/imagenes/like.png" alt="like" width="25" height="25">
+              <img class="alineado" src="data/imagenes/dislike.png" alt="dislike" width="25" height="25">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+   </section>
+
+   <section class="nosotros">
+    <div>
+      <h1 class="margenes tituloseccion margencard2 titulonos">Sobre nosotros</h1>
+      <p class="margenes textonos">La Cosa Cine es un medio argentino con más de 25 años de historia, nacido como revista impresa y expandido al mundo digital para seguir compartiendo la pasión por el cine, las series y la cultura pop. Con un equipo de redactores fanáticos y especializados, buscamos que cada nota, ranking o recomendación sienta como una charla entre cinéfilos.</p>
+       <button class="nosotrosboton margenes">Leer</button> 
+    </div>
+    <div>
+      <img class="margenes margencard2" src="data/imagenes/revista.png" alt="revista">
+    </div>
+   </section>
+
+   <footer class="foot">
+    <img  class="margenesfoot" src="data/imagenes/redessociales.png" alt="redes">
+    <p class="tamanofoot margenesfoot">Politica de privacidad    |    Accesibilidad    |    Ayuda y soporte    |    Opciones de cookies</p>
+    <p class="tamanofoot margenesfoot">© 2025 La Cosa Cine - web@lacosacine.com</p>
+   </footer>
+   
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
